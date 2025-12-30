@@ -1,0 +1,7 @@
+{
+  "name": "SismoExplorer - Ondas Sísmicas Interativas",
+  "description": "Uma plataforma interativa para explorar a ciência por trás das ondas sísmicas, com simulações em tempo real e assistente IA.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
